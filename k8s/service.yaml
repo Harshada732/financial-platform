@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: financial-platform-service
+
+spec:
+  type: LoadBalancer
+
+  selector:
+    app: financial-platform
+
+  ports:
+    - port: 80
+      targetPort: 8000
